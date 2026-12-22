@@ -59,3 +59,9 @@ $fc = Read-Host 'FreeCAD 的 bin 目录中 python.exe 的完整路径'
 脚本只向 `enclosure/build/` 输出本地模型、网格和校验结果。不要使用 `python -O`，几何断言需要启用。验证包含闭合网格、壳体干涉、安装孔、风扇、接口包络和合盖路径。实际打印偏差以及未建模元件仍需试装。
 
 如需重新渲染，另用装有 NumPy 和 Pillow 9.1+ 的 Python 执行 `python enclosure/cad/render.py`。默认读取仓库内的网格，添加 `--rebuilt` 使用本地重建的网格，图片写入 `enclosure/build/images/`。
+
+## 许可 / License
+
+© 2026 Cyrus-YH. 原创 V6.1 外壳的 [FreeCAD 源模型](cad/Galileo_Gen2_V6_1_3010.FCStd) 和 [STL 设计文件](print/) 依据 [CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)](../LICENSE-CERN-OHL-P-2.0) 发布。模型重建脚本和原创文档依据 [MIT](../LICENSE) 发布。原有第三方权利与许可不变。
+
+The original V6.1 FreeCAD model and STL design files are licensed under CERN-OHL-P-2.0; the build scripts and original documentation are MIT-licensed. Third-party rights and licenses are unchanged.
