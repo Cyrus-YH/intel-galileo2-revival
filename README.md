@@ -1,15 +1,40 @@
-# Intel Galileo Gen 2
+<div align="center">
 
-[English](README.en.md) · [串口与固件](docs/windows.md) · [Linux 与 SSH](docs/linux.md) · [实测记录](docs/measurements.md) · [打印外壳](enclosure/README.md)
+# Intel Galileo Gen 2 Revival
 
-给 Galileo Gen 2 接好独立电源后，通过 USB CLIENT 就能检查串口、控制 D13 指示灯，并从板上的 Linux 读取系统信息。仓库还提供空载引脚自检、性能与温度采样程序，以及适配 3010 风扇的 V6.1 外壳。
+**让一块经典的 x86 嵌入式开发板重新运转。**
+
+从 Arduino 固件、USB 串口与 Linux 工具，到 Python 3、硬件诊断、性能测试与可打印外壳：  
+一份可以动手复现、测量和继续改造的 Galileo Gen 2 复活记录。
+
+[English](README.en.md) · [快速上手](#快速上手) · [实测数据](#实测数据) · [3D 打印外壳](enclosure/README.md) · [贡献指南](CONTRIBUTING.md)
+
+</div>
 
 <p align="center">
-  <img src="enclosure/images/Preview.png" alt="上下盖合拢后的 Galileo Gen 2 外壳" width="47%">
-  <img src="enclosure/images/Exploded.png" alt="分开展示的上盖、底座与通风槽" width="47%">
+  <img src="enclosure/images/Preview.png" alt="V6.1 Galileo Gen 2 外壳装配渲染" width="47%">
+  <img src="enclosure/images/Exploded.png" alt="外壳爆炸视图" width="47%">
 </p>
 
-## 从哪里开始
+## 项目亮点
+
+| 能力 | 你可以做什么 |
+| --- | --- |
+| 固件与串口 | 使用 Arduino 工具链烧录示例，通过 USB CLIENT 控制 D13 LED 并查询状态 |
+| Linux 与 Python | 检查板端系统与存储，通过 SSH 管理，按文档为 i586 系统构建 Python 3 |
+| 硬件诊断 | 使用 GPIO / PWM 回读、CPU、microSD、TCP 和温度采样工具 |
+| 3D 打印外壳 | V6.1 两件式外壳，适配 30 × 30 × 10 mm 风扇，提供 FreeCAD 源模型、STL 和接口试件 |
+
+**不需要开发板也能开始。** 仓库内附样例记录和离线测试，可用 Python 3.11+ 复算实测数据：
+
+```sh
+python tools/results.py
+python -m unittest discover -s tests -v
+```
+
+这两条命令不打开串口，也不会连接实际开发板。
+
+## 快速上手
 
 | 你手边有什么 | 第一步 | 可以看到什么 |
 | --- | --- | --- |
@@ -42,9 +67,9 @@
 MODE=BLINK MS=250 D13=1 EDGES=0
 ```
 
-默认构建关闭 USB Shell。`INFO` 会返回固定的 Linux 查询结果，其中可能含网络地址。报告写入 Git 忽略的 `.local/`。旧版系统只宜在受信任的隔离网络中使用。
+默认构建关闭 USB Shell。`INFO` 会返回固定的 Linux 查询结果，其中可能含网络地址。报告写入本地 `.local/`，不要提交到公开仓库。旧版系统只宜在受信任的隔离网络中使用。
 
-## 一块开发板的实测结果
+## 实测数据
 
 以下结果来自同一块运行 Intel IoT DevKit 3.5 的 Galileo Gen 2。数据和方法见[实测记录](docs/measurements.md)，可以用 [样例文件](samples/) 独立复算。
 
@@ -73,4 +98,16 @@ MODE=BLINK MS=250 D13=1 EDGES=0
 
 仓库不附带系统镜像、工具链、登录信息或个人备份。[本地验证说明](CONTRIBUTING.md)列出测试命令和提交前检查项。
 
-本项目由社区独立整理，未附开源许可证。外部依赖的来源见各模块说明。
+## 许可证与第三方依赖
+
+本项目为独立的 Galileo Gen 2 复活项目。原创内容采用以下两种许可证：
+
+- **软件与原创文档：** [MIT License](LICENSE)。
+- **原创外壳设计：** [CERN-OHL-P-2.0](LICENSE-CERN-OHL-P-2.0)，适用于 `enclosure/cad/Galileo_Gen2_V6_1_3010.FCStd` 和 `enclosure/print/` 内的 STL 设计文件。
+
+© 2026 Cyrus-YH。第三方软件、工具链和依赖不在上述授权范围内，仍遵循各自的许可证。具体来源见各模块说明。
+
+## 支持这个项目
+
+如果这个项目对你有帮助，欢迎在 GitHub 点一个 **⭐ Star**。这将帮助更多对经典嵌入式硬件感兴趣的朋友发现它，也欢迎通过 [Issues](https://github.com/Cyrus-YH/intel-galileo2-revival/issues) 分享你的复活经验、反馈问题或提出改进建议。
+
