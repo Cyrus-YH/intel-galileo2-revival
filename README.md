@@ -12,8 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="enclosure/images/Preview.png" alt="V6.1 Galileo Gen 2 外壳装配渲染" width="47%">
-  <img src="enclosure/images/Exploded.png" alt="外壳爆炸视图" width="47%">
+  <img src="docs/galileo-gen2.png" alt="Intel Galileo Gen 2 开发板" width="600">
 </p>
 
 ## 项目亮点
@@ -84,6 +83,15 @@ MODE=BLINK MS=250 D13=1 EDGES=0
 
 满载测试只记录了片上传感器读数。没有对照风扇、环境温度或转速数据，因此无法据此比较风扇性能。
 
+## 3D 打印外壳
+
+<p align="center">
+  <img src="enclosure/images/Preview.png" alt="V6.1 Galileo Gen 2 外壳装配渲染" width="47%">
+  <img src="enclosure/images/Exploded.png" alt="外壳爆炸视图" width="47%">
+</p>
+
+[查看 V6.1 外壳设计、打印文件与装配说明](enclosure/README.md)。
+
 ## 项目目录
 
 | 路径 | 内容 |
@@ -106,6 +114,8 @@ MODE=BLINK MS=250 D13=1 EDGES=0
 - **原创外壳设计：** [CERN-OHL-P-2.0](LICENSE-CERN-OHL-P-2.0)，适用于 `enclosure/cad/Galileo_Gen2_V6_1_3010.FCStd` 和 `enclosure/print/` 内的 STL 设计文件。
 
 © 2026 Cyrus-YH。第三方软件、工具链和依赖不在上述授权范围内，仍遵循各自的许可证。具体来源见各模块说明。
+
+**板卡图片：** [IntelGalileoGen2.png](https://commons.wikimedia.org/wiki/File:IntelGalileoGen2.png)，Mwilde2，依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，原图未修改，不属于本仓库的 MIT 或 CERN-OHL-P 授权范围。
 
 ## 支持这个项目
 

@@ -11,8 +11,7 @@ Arduino firmware · USB serial · Linux tools · Python 3 · Hardware diagnostic
 </div>
 
 <p align="center">
-  <img src="enclosure/images/Preview.png" alt="Assembled V6.1 enclosure render" width="47%">
-  <img src="enclosure/images/Exploded.png" alt="Exploded enclosure render" width="47%">
+  <img src="docs/galileo-gen2.png" alt="Intel Galileo Gen 2 development board" width="600">
 </p>
 
 ## Project highlights
@@ -83,6 +82,11 @@ Only the on-chip temperature sensor was recorded. There was no controlled fan co
 
 ## 3D-printable enclosure
 
+<p align="center">
+  <img src="enclosure/images/Preview.png" alt="Assembled V6.1 enclosure render" width="47%">
+  <img src="enclosure/images/Exploded.png" alt="Exploded enclosure render" width="47%">
+</p>
+
 Print the [port gauge](enclosure/print/PortCheck.stl) first. The [base](enclosure/print/Base.stl) and [lid](enclosure/print/Cover.stl) are oriented for printing at 100% scale in millimetres. The [FreeCAD model](enclosure/cad/Galileo_Gen2_V6_1_3010.FCStd) is editable. The [assembly guide](enclosure/README.md) lists fasteners and clearances.
 
 [Linux and SSH](docs/linux.md) · [Offline image inspection](tools/microsd/README.md) · [Python cross-build](tools/python/README.md) · [Local checks](CONTRIBUTING.md)
@@ -95,6 +99,8 @@ Original project materials are licensed as follows:
 - **Original enclosure designs:** [CERN-OHL-P-2.0](LICENSE-CERN-OHL-P-2.0), covering `enclosure/cad/Galileo_Gen2_V6_1_3010.FCStd` and the STL design files in `enclosure/print/`.
 
 Copyright © 2026 Cyrus-YH. Third-party software, toolchains and dependencies retain their own licenses; see the relevant module guides for sources. No OS images, bundled toolchains or private backups are included.
+
+**Board photograph:** [IntelGalileoGen2.png](https://commons.wikimedia.org/wiki/File:IntelGalileoGen2.png) by Mwilde2, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), used unmodified and excluded from this repository’s MIT and CERN-OHL-P license grants.
 
 ## Support this project
 
