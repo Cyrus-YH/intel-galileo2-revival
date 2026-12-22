@@ -1,0 +1,10 @@
+uint sum volatile 48.941 million iterations/s 46 C
+double mul+add 11.225 million iterations/s 46 C
+uint sum volatile 49.048 million iterations/s 46 C
+double mul+add 11.220 million iterations/s 46 C
+uint sum volatile 48.999 million iterations/s 46 C
+double mul+add 11.225 million iterations/s 46 C
+uint sum volatile 49.031 million iterations/s 46 C
+double mul+add 11.227 million iterations/s 46 C
+uint sum volatile 49.036 million iterations/s 46 C
+double mul+add 11.225 million iterations/s 46 C

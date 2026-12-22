@@ -1,0 +1,5 @@
+Python sum iterations/s [202620.864, 202858.936, 202689.827] median 202689.827 C 46.0
+copy MiB/s [38.287, 38.289, 38.298] median 38.289 C 46.0
+SHA256 MiB/s [4.218, 4.213, 4.219] median 4.218 C 46.0
+SD write fsync MiB/s 11.738233115601982 C 46.0
+SD read MiB/s 20.796981347269536 device read MiB 32.0 C 46.0

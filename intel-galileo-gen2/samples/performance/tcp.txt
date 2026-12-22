@@ -1,0 +1,3 @@
+PC to board Mbps 94.68157227100448
+board to PC Mbps 94.65085148427444
+end C 46.0
