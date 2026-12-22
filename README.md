@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="docs/galileo-gen2.png" alt="Intel Galileo Gen 2 开发板" width="600">
+  <img src="docs/galileo-gen2-adafruit.png" alt="Intel Galileo Gen 2 开发板" width="600">
 </p>
 
 ## 项目亮点
@@ -115,7 +115,7 @@ MODE=BLINK MS=250 D13=1 EDGES=0
 
 © 2026 Cyrus-YH。第三方软件、工具链和依赖不在上述授权范围内，仍遵循各自的许可证。具体来源见各模块说明。
 
-**板卡图片：** [IntelGalileoGen2.png](https://commons.wikimedia.org/wiki/File:IntelGalileoGen2.png)，Mwilde2，依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授权，原图未修改，不属于本仓库的 MIT 或 CERN-OHL-P 授权范围。
+**板卡图片：** [Adafruit 产品照片](https://www.adafruit.com/product/2188)，使用裁剪版，图片版权归原权利人，不属于本仓库的 MIT 或 CERN-OHL-P 授权范围。详见[图片来源](docs/galileo-gen2-photo-credit.md)。
 
 ## 支持这个项目
 

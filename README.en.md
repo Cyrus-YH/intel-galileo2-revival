@@ -11,7 +11,7 @@ Arduino firmware · USB serial · Linux tools · Python 3 · Hardware diagnostic
 </div>
 
 <p align="center">
-  <img src="docs/galileo-gen2.png" alt="Intel Galileo Gen 2 development board" width="600">
+  <img src="docs/galileo-gen2-adafruit.png" alt="Intel Galileo Gen 2 development board" width="600">
 </p>
 
 ## Project highlights
@@ -100,7 +100,7 @@ Original project materials are licensed as follows:
 
 Copyright © 2026 Cyrus-YH. Third-party software, toolchains and dependencies retain their own licenses; see the relevant module guides for sources. No OS images, bundled toolchains or private backups are included.
 
-**Board photograph:** [IntelGalileoGen2.png](https://commons.wikimedia.org/wiki/File:IntelGalileoGen2.png) by Mwilde2, licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), used unmodified and excluded from this repository’s MIT and CERN-OHL-P license grants.
+**Board photograph:** [Adafruit product photograph](https://www.adafruit.com/product/2188), cropped; all rights remain with the original rights holder. Excluded from this repository’s MIT and CERN-OHL-P license grants. See [image credits](docs/galileo-gen2-photo-credit.md).
 
 ## Support this project
 
